@@ -1,0 +1,66 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 20% 20%, #20304a, #090f1a 70%);
+  color: #ecf2ff;
+}
+
+.game-wrapper {
+  width: min(92vw, 480px);
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(15, 24, 38, 0.85);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.7rem;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+canvas {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1;
+  border: 2px solid #3c547a;
+  border-radius: 12px;
+  background: #0f1a2d;
+}
+
+.controls {
+  margin-top: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  color: #0b1830;
+  background: #9bc1ff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b9d3ff;
+}
